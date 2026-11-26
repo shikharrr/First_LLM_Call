@@ -18,6 +18,6 @@ message = {"role": role, "content": prompt}
 messages = [message]
 response = client.chat.completions.create(model=model, messages=messages)
 
-print(response)
-print("-------------------------")
+# print(response)
+# print("-------------------------")
 print(response.choices[0].message.content)
