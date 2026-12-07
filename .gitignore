@@ -14,3 +14,13 @@ wheels/
 history.json
 
 First_LLM_Call.code-workspace
+
+# Streamlit secrets (local)
+.streamlit/secrets.toml
+
+# Editor and notebook leftovers
+.vscode/
+.ipynb_checkpoints/
+
+# Logs
+*.log
