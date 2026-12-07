@@ -9,4 +9,5 @@ dependencies = [
     "groq>=1.7.0",
     "ipykernel>=7.4.0",
     "python-dotenv>=1.2.4",
+    "streamlit>=1.68.0",
 ]

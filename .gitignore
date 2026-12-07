@@ -10,3 +10,7 @@ wheels/
 .venv
 
 .env
+
+history.json
+
+First_LLM_Call.code-workspace
