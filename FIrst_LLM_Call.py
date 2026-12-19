@@ -15,7 +15,7 @@ client = Groq(api_key=api_key)
 MODEL = "openai/gpt-oss-20b"
 SYSTEM_PROMPT = {"role": "system", "content": "You are a helpful AI assistant"}
 
-st.title("Groq Chatbot")
+st.title("Chatbot using Groq")
 
 # Memory: session_state survives Streamlit's re-runs
 if "messages" not in st.session_state:
